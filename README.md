@@ -4,13 +4,15 @@
 
 ## 界面
 
-| 记录 | 亲喂 | 时间选择 |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/phone-home.png" width="240" alt="记录页"> | <img src="docs/screenshots/phone-nursing.png" width="240" alt="亲喂"> | <img src="docs/screenshots/phone-picker.png" width="240" alt="时间选择器"> |
-
-| 横屏 | iPad |
+| 记录 | 亲喂 |
 |:---:|:---:|
-| <img src="docs/screenshots/phone-landscape.png" width="440" alt="横屏"> | <img src="docs/screenshots/ipad-home.png" width="440" alt="iPad"> |
+| <img src="docs/screenshots/phone-home.png" width="280" alt="记录页"> | <img src="docs/screenshots/phone-nursing.png" width="280" alt="亲喂"> |
+
+| 时间选择 | iPad |
+|:---:|:---:|
+| <img src="docs/screenshots/phone-picker.png" width="280" alt="时间选择器"> | <img src="docs/screenshots/ipad-home.png" width="280" alt="iPad"> |
+
+<img src="docs/screenshots/phone-landscape.png" width="620" alt="横屏">
 
 > 截图里是示例数据。
 
