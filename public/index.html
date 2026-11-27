@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF6F0" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="奶记" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>奶记</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="edit-dialog" class="sheet" tabindex="-1" closedby="any" aria-labelledby="edit-title"></dialog>
+  <dialog id="picker-dialog" class="sheet picker-sheet" tabindex="-1" closedby="any" aria-labelledby="picker-title"></dialog>
+  <dialog id="passcode-dialog" class="sheet" tabindex="-1" closedby="any" aria-labelledby="passcode-title"></dialog>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

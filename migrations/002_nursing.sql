@@ -1,0 +1,4 @@
+-- 亲喂支持：母乳分亲喂/瓶喂，亲喂记时长与左右侧
+ALTER TABLE records ADD COLUMN method TEXT NOT NULL DEFAULT 'bottle';
+ALTER TABLE records ADD COLUMN minutes INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE records ADD COLUMN side TEXT NOT NULL DEFAULT '';

@@ -1,0 +1,10 @@
+.dev.vars
+.cf/
+.cf-cache/
+.cf-token
+node_modules/
+.pnpm-store/
+.shots/
+.wrangler/
+wrangler.jsonc
+.DS_Store
