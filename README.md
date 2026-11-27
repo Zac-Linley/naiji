@@ -2,6 +2,18 @@
 
 给宝贝记喂奶：时间、奶量（ml）、奶粉还是母乳。一个网页，加到 iPhone / iPad 主屏幕就能当 App 用。
 
+## 界面
+
+| 记录 | 亲喂 | 时间选择 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/phone-home.png" width="240" alt="记录页"> | <img src="docs/screenshots/phone-nursing.png" width="240" alt="亲喂"> | <img src="docs/screenshots/phone-picker.png" width="240" alt="时间选择器"> |
+
+| 横屏 | iPad |
+|:---:|:---:|
+| <img src="docs/screenshots/phone-landscape.png" width="440" alt="横屏"> | <img src="docs/screenshots/ipad-home.png" width="440" alt="iPad"> |
+
+> 截图里是示例数据。
+
 ## 用起来
 
 1. 打开部署好的地址，输入口令。
